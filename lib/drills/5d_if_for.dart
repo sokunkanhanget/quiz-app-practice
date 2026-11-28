@@ -24,15 +24,14 @@ class WeatherIcon extends StatelessWidget {
     switch(weather) {
       case Weather.sunny:
         icon = Icon(Icons.wb_sunny);
+        break;
       case Weather.cloudy:
         icon = Icon(Icons.cloud);
+        break;
       case Weather.rainy:
         icon = Icon(Icons.umbrella);
+        break;
     }
-
-    return Center(child: switch(weather){
-      
-    });
-    
+    return Center(child: icon);
   }
 }
