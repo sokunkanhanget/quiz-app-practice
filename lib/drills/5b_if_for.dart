@@ -13,9 +13,8 @@ class SizePicker extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        ElevatedButton(onPressed: () { }, child: const Text('S')),
-        ElevatedButton(onPressed: () {}, child: const Text('M')),
-        ElevatedButton(onPressed: () {}, child: const Text('L')),
+        for ( var size in sizes)
+          ElevatedButton(onPressed: () {}, child: Text(size)),
       ],
     );
   }
